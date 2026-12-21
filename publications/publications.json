@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "citationCountsUpdatedAt": "2026-12-15T01:56:59+00:00",
+  "citationCountsUpdatedAt": "2026-12-21T15:34:31+00:00",
   "publications": [
     {
       "id": "metabolic-hypergraphs",
@@ -14,7 +14,7 @@
       "publicationDate": "2023",
       "citation": "Entropy 25.11 (2023)",
       "semanticScholarId": "DOI:10.3390/e25111537",
-      "citationCount": 13,
+      "citationCount": 14,
       "semanticScholarUrl": "https://www.semanticscholar.org/paper/de5f39ae3daf79c8e993d5026ca88b8d4d188e33",
       "detailUrl": "publications/metabolichypergraphs/metabolichypergraphs.html",
       "semanticScholarPaperId": "de5f39ae3daf79c8e993d5026ca88b8d4d188e33"
@@ -30,7 +30,7 @@
       "publicationDate": "2024",
       "citation": "Physical Review E 109 (5), 054309",
       "semanticScholarId": "ARXIV:2306.09499",
-      "citationCount": 4,
+      "citationCount": 5,
       "semanticScholarUrl": "https://www.semanticscholar.org/paper/d41361095f2c22181a2da1e815f0aea664596b3d",
       "detailUrl": "publications/urwmerw/urwmerw.html",
       "semanticScholarPaperId": "d41361095f2c22181a2da1e815f0aea664596b3d"
@@ -47,7 +47,7 @@
       "publicationDate": "2026",
       "citation": "Nature communications 17.1 (2026)",
       "semanticScholarId": "DOI:10.1038/s41467-026-70096-w",
-      "citationCount": 10,
+      "citationCount": 11,
       "semanticScholarUrl": "https://www.semanticscholar.org/paper/4ffe2e544a58255cc34184cda323c8b02a17a4e6",
       "detailUrl": "publications/rumormodel/rumormodel.html",
       "semanticScholarPaperId": "4ffe2e544a58255cc34184cda323c8b02a17a4e6"
